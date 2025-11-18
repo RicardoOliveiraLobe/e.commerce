@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minha Loja - LogicStore</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>TechStore</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>As Melhores Ofertas de Tecnologia</h2>
+      <p>Encontre eletrônicos com até 50% de desconto hoje.</p>
+      <br />
+      <button
+        onclick="document.getElementById('produtos').scrollIntoView({behavior: 'smooth'})"
+      >
+        Ver Ofertas
+      </button>
+    </section>
+
+    <section id="produtos" class="products-section">
+      <h2>Destaques da Semana</h2>
+
+      <div class="carousel-container">
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="carousel-track" id="track">
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Fone+Bluetooth"
+              alt="Produto 1"
+            />
+            <div class="card-info">
+              <h3>Headphone Pro</h3>
+              <p>Cancelamento de ruído ativo.</p>
+              <span class="price">R$ 299,90</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Smartwatch"
+              alt="Produto 2"
+            />
+            <div class="card-info">
+              <h3>Smartwatch V2</h3>
+              <p>Monitor cardíaco e GPS.</p>
+              <span class="price">R$ 450,00</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Camera+DSLR"
+              alt="Produto 3"
+            />
+            <div class="card-info">
+              <h3>Câmera 4K</h3>
+              <p>Lente 50mm inclusa.</p>
+              <span class="price">R$ 3.200,00</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Teclado+Gamer"
+              alt="Produto 4"
+            />
+            <div class="card-info">
+              <h3>Teclado Mecânico</h3>
+              <p>Switch Blue e RGB.</p>
+              <span class="price">R$ 180,00</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Notebook+Ultra"
+              alt="Produto 5"
+            />
+            <div class="card-info">
+              <h3>Notebook Ultra</h3>
+              <p>i7, 16GB RAM, SSD.</p>
+              <span class="price">R$ 4.500,00</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <img
+              src="https://placehold.co/280x200/e0e0e0/000000?text=Console+X"
+              alt="Produto 6"
+            />
+            <div class="card-info">
+              <h3>Console X</h3>
+              <p>Nova geração de jogos.</p>
+              <span class="price">R$ 3.800,00</span>
+              <button
+                class="btn-buy"
+                onclick="alert('Adicionado ao carrinho!')"
+              >
+                Comprar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 TechStore. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
